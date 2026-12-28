@@ -739,7 +739,7 @@ Chester &mdash; January 2025
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!--- COLOPHON -->
-<p align="center"><strong><!-- NAME -->The PracticalSeries of Publications&nbsp;&mdash;&nbsp;<!-- COPYRGT -->Copyright &copy; 2025 Michael Gledhill</strong></p>
+<p align="center"><strong><!-- NAME -->The PracticalSeries of Publications&nbsp;&mdash;&nbsp;<!-- COPYRGT -->Copyright &copy; 2026 Michael Gledhill</strong></p>
 
 <!--- LINKS AND LOCATION BADGE -->
 <p align="center">
